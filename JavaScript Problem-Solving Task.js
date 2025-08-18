@@ -17,7 +17,7 @@ console.log(reverseString("hello"));
 
 output("olleh")
 
-
+---------------------------------------------------------------------------------------------------
 
 Problem 2: Count Vowels in a String
 Write a function that counts how many vowels (a, e, i, o, u) are in a given string.
@@ -42,7 +42,7 @@ function countVowels(str) {
 
 console.log(countVowels("programming")); 
 
-
+------------------------------------------------------------------------------------------------------
 
 Problem 3: Check for Palindrome
 Write a function that checks if a string is a palindrome (reads the same forward and backward).
@@ -55,15 +55,15 @@ Input: "hello"
 Output: false
 
 function isPalindrome(str) {
-  if (str.length <= 1) return true; // base case
-  if (str[0] !== str[str.length - 1]) return false; // mismatch
-  return isPalindrome(str.slice(1, -1)); // recursive check
+  if (str.length <= 1) return true;
+  if (str[0] !== str[str.length - 1]) return false; 
+  return isPalindrome(str.slice(1, -1)); 
 }
 
-// Examples
+
 console.log(isPalindrome("madam")); // true
 console.log(isPalindrome("hello")); // false
-
+----------------------------------------------------------------------------------------------------------
 
 Problem 4: Find the Maximum Number
 Write a function that takes an array of numbers and returns the largest number.
@@ -88,7 +88,7 @@ function findMax(arr) {
 
 console.log(findMax([5, 1, 9, 3])); 
 
-
+----------------------------------------------------------------------------------------------------------
 Problem 5: Remove Duplicates from an Array
 Write a function that removes all duplicate numbers from an array.
 
@@ -99,22 +99,22 @@ Output: [1, 2, 3, 4]
 
 
 function removeDuplicates(arr) {
-  let unique = []; // Step 1: Start with empty array
+  let unique = []; 
 
-  for (let num of arr) {        // Step 2: Loop through each number
-    if (!unique.includes(num)) { // Step 3: Check if not already inside 'unique'
-      unique.push(num);          // Step 4: Add it to 'unique'
+  for (let num of arr) {       
+    if (!unique.includes(num)) { 
+      unique.push(num);          
     }
   }
 
-  return unique; // Step 5: Return the array with no duplicates
+  return unique; 
 }
 
-// Example
+
 console.log(removeDuplicates([1, 2, 2, 3, 4, 4])); 
-// Output: [1, 2, 3, 4]
+Output: [1, 2, 3, 4]
 
-
+------------------------------------------------------------------------------------------------------------------
 
 
 Problem 6: Sum of All Numbers in an Array
@@ -127,16 +127,16 @@ Output: 10
 
 
 function sumArray(arr) {
-  let sum = 0; // Step 1: Start with 0
-  for (let num of arr) { // Step 2: Loop through array
-    sum += num; // Step 3: Add each number
-  }
-  return sum; // Step 4: Return total
+  let sum = 0; 
+  for (let num of arr) { 
+    sum += num; 
+  return sum; 
 }
 
-// Example
-console.log(sumArray([1, 2, 3, 4])); // Output: 10
 
+console.log(sumArray([1, 2, 3, 4])); 
+output:10
+------------------------------------------------------------------------------------------------------------------------
 Problem 7: Find Even Numbers in an Array
 Write a function that returns all even numbers from a given array.
 
@@ -145,8 +145,22 @@ Example:
 Input: [1, 2, 3, 4, 5, 6]
 Output: [2, 4, 6]
 
+function findEvenNumbers(arr) {
+  let evens = []; 
+  for (let num of arr) {       
+    if (num % 2 === 0) {       
+      evens.push(num);         
+    }
+  }
+
+  return evens; 
+}
 
 
+console.log(findEvenNumbers([1, 2, 3, 4, 5, 6])); 
+output: [2,4,6]
+
+------------------------------------------------------------------------------------------------------------------------
 
 
 
@@ -162,8 +176,23 @@ Input: "hello world"
 Output: "Hello World"
 
 
+function capitalizeWords(str) {
+ 
+  const words = str.split(" ");
 
+ 
+  const capitalizedWords = words.map(word => {
+    if (word.length === 0) return ""; 
+    return word[0].toUpperCase() + word.slice(1);
+  });
 
+  
+  return capitalizedWords.join(" ");
+}
+
+console.log(capitalizeWords("hello world")); 
+
+--------------------------------------------------------------------------------------------------------------------------
 
 
 
@@ -179,13 +208,25 @@ Input: 5
 Output: 120
 
 
+function factorial(n) {
+  let result = 1;
+  let i = 1;
+
+  while (i <= n) {
+    result *= i;
+    i++;
+  }
+
+  return result;
+}
+
+console.log(factorial(5)); 
+
+output: 120
 
 
 
-
-
-
-
+-----------------------------------------------------------------------------------------------------------------------------------------
 
 
 
@@ -205,3 +246,19 @@ Example Output:
 
 
 
+function pingPong() {
+  for (let i = 1; i <= 20; i++) {
+    if (i % 3 === 0 && i % 5 === 0) {
+      console.log("PingPong"); 
+    } else if (i % 3 === 0) {
+      console.log("Ping");     
+    } else if (i % 5 === 0) {
+      console.log("Pong");     
+    } else {
+      console.log(i);          
+    }
+  }
+}
+
+
+pingPong();
